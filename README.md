@@ -8,6 +8,7 @@ I build backend and developer infrastructure around LLMs: searchable agent histo
 
 ## Selected work
 
+- **[agent-boundary-eval](https://github.com/andrew05060414/agent-boundary-eval)** — Reproducible defensive security harness and regression test suite for AI coding-agent infrastructure (outbound secret redaction, commit-bound merge gates, workspace confinement, and prompt-injection checks).
 - **[Personal website](https://awang.uk/)** — Project notes, delivery-pipeline evidence, internship experience, and selected contributions. [Source](https://github.com/andrew05060414/andrew05060414.github.io).
 - **[Security engineering & disclosure](https://awang.uk/security/)** — Publication privacy-scan gates, outbound secret redaction, and coordinated disclosure policy.
 - **PXRead, Chronicle, Antiochus** — My personal reading system, a command-line entry point for session search with outbound secret redaction, and the delivery governance around my projects. Their source is private; selected architecture summaries are on my website.
